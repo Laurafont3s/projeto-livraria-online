@@ -1,0 +1,9 @@
+<table>
+    <tr th:each="l : ${livros}">
+        <td th:text="${l.titulo}"></td>
+        <td>
+            <a th:href="@{'/livros/editar/' + ${l.id}}">Editar</a>
+            <a th:href="@{'/livros/excluir/' + ${l.id}}" onclick="return confirm('Excluir?')">Excluir</a>
+        </td>
+    </tr>
+</table>
